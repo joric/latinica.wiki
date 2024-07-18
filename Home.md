@@ -141,7 +141,9 @@ Welcome to the latinica wiki!
 - U nas yestj russkaya latinica, s kotoroj myi smozhem otkazatjsya ot nasiliya nad pravoj rukoj, izvorachivayusjhejsya dlya togo, chtobyi nabiratj 33 bukvyi
 
 <details>
+
 <summary>Statjya celikom na latinice dlya khrabryikh dukhom</summary>
+
 
 Byili vremena, kogda byil zoopark kodirovok, a smski otpravlyalisj latinicej, potomu chto pomesjhalosj boljshe i byilo deshevle, i kazalosj, chto vot vot yesjhyo nemnogo, i myi perejdyom s kirillicyi na latinicu. S tekh por shiroko rasprostranilsya yunikod, i on reshil nashi problemyi s khraneniyem i otobrazheniyem muljtiyazyichnyikh tekstov. No vot chto on ne reshil i ne mog reshitj, tak eto problemyi s naborom kirillicyi, kotoryiye pod prikryitiyem problem zooparka kodirovok proskochili pod radarami obsjhestvennogo vnimaniya. Vsegda luchshe bez pereklyucheniya raskladok, i 26 bukv vsegda budet udobneye nabiratj desyatjyu paljcami, chem 33
 
