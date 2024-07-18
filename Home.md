@@ -137,3 +137,143 @@ Welcome to the latinica wiki!
 - U nas yestj russkaya latinica, s kotoroj pri dolzhnom naporstve myi smozhem nakonec‐to zabyitj o pereklyuchenii raskladok kak o strashnom sne
     
 - U nas yestj russkaya latinica, s kotoroj myi smozhem otkazatjsya ot nasiliya nad pravoj rukoj, izvorachivayusjhejsya dlya togo, chtobyi nabiratj 33 bukvyi
+
+<details>
+<summary></summary>
+
+Byili vremena, kogda byil zoopark kodirovok, a smski otpravlyalisj latinicej, potomu chto pomesjhalosj boljshe i byilo deshevle, i kazalosj, chto vot vot yesjhyo nemnogo, i myi perejdyom s kirillicyi na latinicu. S tekh por shiroko rasprostranilsya yunikod, i on reshil nashi problemyi s khraneniyem i otobrazheniyem muljtiyazyichnyikh tekstov. No vot chto on ne reshil i ne mog reshitj, tak eto problemyi s naborom kirillicyi, kotoryiye pod prikryitiyem problem zooparka kodirovok proskochili pod radarami obsjhestvennogo vnimaniya. Vsegda luchshe bez pereklyucheniya raskladok, i 26 bukv vsegda budet udobneye nabiratj desyatjyu paljcami, chem 33
+
+- S russkoj latinicej mozhet ispoljzovatjsya ta zhe orfografiya, chto i s russkoj kirillicej, potomu chto neudobno paralleljno poljzovatjsya dvumya raznyimi orfografiyami
+    
+
+- Inyimi slovami russkaya latinica peredayot russkuyu fonetiku i orfografiyu stolj zhe khorosho, kak i kirillica
+    
+
+- Russkaya latinica po vozmozhnosti sleduyet naiboleye privyichnomu dlya russkikh variantu latinicyi — anglotranslitu, otklonyayasj ot nego po mere neobkhodimosti lishj dlya dostizheniya celej, perechislennyikh vyishe
+    
+
+- Razumeyetsya, russkaya latinica ni v koyem sluchaye ne ispoljzuyet diakritiku, krome kak dlya oboznacheniya polnostjyu opcionaljnyikh v russkoj pisjmennosti udarenij
+    
+
+- I ona ne otklonyayetsya ot klassicheskikh russkikh nazvanij latinskikh bukv, naprimer, iks ostayotsya iksom, a ne prevrasjhayetsya v kha ili chto pokhuzhe
+    
+
+- A **q** ostayotsya ku, dazhe yesli i ne ispoljzuyetsya dlya zapisi russkikh slov, a ne prevrasjhayetsya v cha ili nechno podobnoye
+    
+
+- Apostrof ostayotsya apostrofom — on uzhe zanyat
+    
+
+Imenno s takim spiskom trebovanij udastsya udovletvoritj srazu vse potrebnosti, kotoryiye po otdeljnosti pyitayutsya zakryitj imeyusjhiyesya standartyi transliteracii russkogo yazyika
+
+### Й
+
+Kak byi ne khotelosj zdesj ispoljzovatj igrek, no **ё** i **йо** u nas orfograficheski razlichayutsya
+
+A krome igreka dlya etikh celej nichto ne podkhodit luchshe, chem jot — **j**
+
+### Myagkij znak
+
+Tut pozhaluj myi ne najdyom nichego luchshe, chem yugoslavskij variant — **j**
+
+- Yestj vengerskij variant — **y**
+    
+- Yestj portugaljskij variant — **h**
+    
+
+Oba eti varianta u nas zanyatyi pod prefiksnyij modifikator glasnyikh bukv (**ya**, **yo**, **yu**) i postfiksnyij modifikator soglasnyikh (**ch**, **sh**, **zh**, **kh**)
+
+A v to zhe vremya **ь** iskhodno oboznachal takoj zvuk, kotoryij voskhodit k praindoyevropejskomu korotkomu glasnomu **/ĭ/**, i v itoge neudiviteljno, chto **й** i **ь** pochti nikogda i ne peresekayutsya
+
+- **ь** vstrechayetsya v osnovnom toljko posle soglasnyikh
+    
+- **й** posle soglasnyikh pochti nikogda ne vstrechayetsya
+    
+
+No chtobyi sokhranitj razlichiye mezhdu etimi bukvami v isklyuchiteljnyikh sluchayakh, myi sobstvenno mozhem postavitj pered **ь** nemoj soglasnyij — **h**, i poluchitj **hj** kak oboznacheniye dlya **ь** v tekh sluchayakh, kogda v kirillice on stoit ne posle soglasnogo. Zdesj u nas ne voznikayet nikakoj kollizii, potomu chto ispoljzuyetsya on v kachestve modifikatora soglasnogo ili nemogo soglasnogo — v lyubom sluchaye myi takim obrazom oboznachayem soglasnyij, kotoryij odnoznachno opredelyayet rolj vperediidusjhego **j**
+
+A chto zhe **й** posle soglasnyikh v slovakh tipa **безйодовый** i **трансйеменский**?
+
+Zdesj myi mozhem prosto vospoljzovatjsya tvyordyim znakom dlya razdeleniya
+
+### Tvyordyij znak
+
+Itak, **ь** u nas iskhodno oboznachal slavyanskij zvuk, kotoryij voskhodit k praindoyevropejskomu **/ĭ/**
+
+A kakoj zvuk oboznachal **ъ**?
+
+Zvuk, kotoryij voskhodit k praindoyevropejskomu **/ŭ/**
+
+I yesli v pare **i—j** myi vidim, chto khvostik pod bukvoj u nas oboznachayet kratkostj, budj to v variante **ь** ili **й**, to putyom pribavleniya khvostika k **u** myi poluchim ni chto inoye, kak **y**
+
+- **bezyjodovyij**
+    
+- **transyjyemenskij**
+    
+- **obyyavleniye**
+    
+- **dizyyunkciya**
+    
+- **podyyezd**
+    
+
+Ne voznikayet li zdesj u nas kolliziya s prefiksnyim modifikatorom glasnyikh v **ya**, **yo**, **yu**?
+
+Nu strogo govorya v isklyuchiteljno redkikh sluchayakh voznikayet, v takikh slovakh kak **Чанъань**, i na eti chrezvyichajno redkiye sluchai u nas uzhe yestj nemoj soglasnyij **h** — **Chanyhanj**
+
+V tekh sluchayakh, kogda tvyordyij znak idyot ne posle soglasnoj, vsyo po analogii s myagkim znakom — **hy**
+
+I teperj u nas yestj vsyo neobkhodimoye, chtobyi skonstruirovatj **ы**
+
+### Ы
+
+**Ы** u nas ni chto inoye, kak ligatura **ъи**
+
+I vot myi poluchayem otlichnyij digraf dlya **ы** — **yi**
+
+Myi ustranili kolliziyu anglotranslita, kogda **ы** konfliktovalo s prefiksnyim modifikatorom glasnyikh
+
+А ещё мы устранили один из грехов кириллицы:
+
+- **игр**ать — под**ыгр**ать
+    
+- **igr**atj — pody**igr**atj
+    
+
+I teperj u nas yestj vsyo neobkhodimoye dlya peredachi **э** posle soglasnyikh v tekh nechastyikh sluchayakh, kogda eto vsyo zhe neobkhodimo
+
+### Э posle soglasnyikh
+
+- igratj — syigratj
+    
+- ekonomitj — s**ye**konomitj
+    
+
+Vsyo delayem po analogii s **и—ы**
+
+### Ц i Щ
+
+**c** i **sjh**
+
+- ts — тс
+    
+- **c** — **ц**
+    
+- sch — сч
+    
+- shch — шч
+    
+- **sjh** — **щ**
+    
+
+### Teperj u nas yestj russkaya latinica
+
+- U nas yestj russkaya latinica, kotoraya obespechivayet maksimaljnyij okhvat shriftov
+    
+- U nas yestj russkaya latinica, kotoruyu mozhno nabiratj s lyuboj latinskoj raskladki
+    
+- U nas yestj russkaya latinica, s kotoroj pri dolzhnom naporstve myi smozhem nakonec‐to zabyitj o pereklyuchenii raskladok kak o strashnom sne
+    
+- U nas yestj russkaya latinica, s kotoroj myi smozhem otkazatjsya ot nasiliya nad pravoj rukoj, izvorachivayusjhejsya dlya togo, chtobyi nabiratj 33 bukvyi
+
+</details>
