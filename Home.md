@@ -285,6 +285,5 @@ Vsyo delayem po analogii s **и—ы**
 
 ## References
 
-* [Russkaya latinica](https://habr.com/ru/articles/828722/) (Habr)
 * [Долгая дорога к латинице: чему учит 23-летний опыт Узбекистана?](https://365info.kz/2016/03/trudnaya-latinitsa)
 * [Лингвистическое строительство в СССР: как бесписьменные народы получали алфавит](https://vatnikstan.ru/history/soviet_lingvoconstr/)
