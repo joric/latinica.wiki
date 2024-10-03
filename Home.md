@@ -282,3 +282,8 @@ Vsyo delayem po analogii s **и—ы**
 - U nas yestj russkaya latinica, s kotoroj myi smozhem otkazatjsya ot nasiliya nad pravoj rukoj, izvorachivayusjhejsya dlya togo, chtobyi nabiratj 33 bukvyi
 
 </details>
+
+## References
+
+* [Долгая дорога к латинице: чему учит 23-летний опыт Узбекистана?](https://365info.kz/2016/03/trudnaya-latinitsa)
+* [Лингвистическое строительство в СССР: как бесписьменные народы получали алфавит](https://vatnikstan.ru/history/soviet_lingvoconstr/)
